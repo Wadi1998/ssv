@@ -1,0 +1,111 @@
+{
+  "business": {
+    "name": "S&S bv",
+    "slogan": "Votre garage indépendant à Oudenburg",
+    "address": "Brugsesteenweg 201, 8460 Oudenburg",
+    "phone": "0471 74 73 22",
+    "email": "info@ss-bv.be",
+    "vat": "BE1018890572",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Brugsesteenweg+201+Oudenburg",
+    "social": {
+      "instagram": "https://www.instagram.com/s_s__bv/",
+      "facebook": "https://www.facebook.com/Sedrak.SSSSSSSSSSSSS"
+    },
+    "hours": {
+      "appointmentOnly": true,
+      "weekdays": "Lundi - Vendredi : 08:00-12:00 et 13:00-16:30",
+      "weekend": "Samedi & Dimanche : fermé"
+    }
+  },
+  "services": [
+    {
+      "id": "maintenance",
+      "icon": "Wrench",
+      "titleKey": "services.maintenance.title",
+      "descriptionKey": "services.maintenance.description"
+    },
+    {
+      "id": "inspection",
+      "icon": "ClipboardCheck",
+      "titleKey": "services.inspection.title",
+      "descriptionKey": "services.inspection.description"
+    },
+    {
+      "id": "vans",
+      "icon": "Truck",
+      "titleKey": "services.vans.title",
+      "descriptionKey": "services.vans.description"
+    }
+  ],
+  "whyChoose": [
+    {
+      "id": "allBrands",
+      "icon": "Car",
+      "titleKey": "whyChoose.items.allBrands.title",
+      "descriptionKey": "whyChoose.items.allBrands.description"
+    },
+    {
+      "id": "personalService",
+      "icon": "UserCheck",
+      "titleKey": "whyChoose.items.personalService.title",
+      "descriptionKey": "whyChoose.items.personalService.description"
+    },
+    {
+      "id": "fairPrices",
+      "icon": "BadgeEuro",
+      "titleKey": "whyChoose.items.fairPrices.title",
+      "descriptionKey": "whyChoose.items.fairPrices.description"
+    }
+  ],
+  "faq": [
+    "frequency",
+    "extraIssues",
+    "payment",
+    "waiting",
+    "hours"
+  ],
+  "serviceDetails": [
+    {
+      "id": "small-maintenance",
+      "title": "Petit entretien",
+      "items": [
+        "Vidange avec huile qualité",
+        "Remplacement filtre à huile et filtre à air",
+        "Contrôle liquide de frein et liquide de refroidissement",
+        "Inspection visuelle freins et pneus",
+        "Contrôle éclairage et essuie-glaces"
+      ]
+    },
+    {
+      "id": "large-maintenance",
+      "title": "Grand entretien",
+      "items": [
+        "Service freins complet avec plaquettes",
+        "Remplacement bougies et filtres",
+        "Contrôle et réglage courroie de distribution",
+        "Diagnostic complet",
+        "Inspection châssis et suspension"
+      ]
+    },
+    {
+      "id": "inspection",
+      "title": "Pré-contrôle technique",
+      "items": [
+        "Inspection préalable complète",
+        "Conseil et planification",
+        "Réparation des points de contrôle",
+        "Véhicule prêt pour le contrôle technique"
+      ]
+    },
+    {
+      "id": "vans",
+      "title": "Camionnettes légères",
+      "items": [
+        "Achat/vente de véhicules utilitaires",
+        "Expertise technique préalable",
+        "Après-vente et suivi",
+        "Conseil personnalisé selon votre activité"
+      ]
+    }
+  ]
+}

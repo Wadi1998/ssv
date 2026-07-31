@@ -1,0 +1,162 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Diensten",
+    "vehicles": "Bestelwagens",
+    "quote": "Offerte",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Uw onafhankelijke garage in Oudenburg",
+    "subtitle": "Onderhoud, reparaties en verkoop van lichte vrachtwagens. Persoonlijke service, transparante prijzen en expertise voor alle merken.",
+    "ctaQuote": "Offerte aanvragen",
+    "ctaVehicles": "Bekijk het aanbod"
+  },
+  "whyChoose": {
+    "title": "Waarom kiezen voor S&S bv ?",
+    "subtitle": "Ambachtelijke service met de expertise van een gepassioneerde professional.",
+    "items": {
+      "allBrands": {
+        "title": "Alle merken",
+        "description": "Elk voertuig wordt met dezelfde expertise behandeld, van stadsauto tot bestelwagen."
+      },
+      "personalService": {
+        "title": "Persoonlijke service",
+        "description": "U spreekt rechtstreeks met de garagist die aan uw wagen werkt. Geen nummer, geen tussenpersoon."
+      },
+      "fairPrices": {
+        "title": "Eerlijke prijzen",
+        "description": "Duidelijke offerte op voorhand. U betaalt alleen voor het werk dat daadwerkelijk wordt uitgevoerd."
+      }
+    }
+  },
+  "services": {
+    "title": "Onze diensten",
+    "subtitle": "Van routineonderhoud tot verkoop van bestelwagens, wij regelen alles rond uw voertuig.",
+    "maintenance": {
+      "title": "Onderhoud & Herstellingen",
+      "description": "Klein en groot onderhoud voor alle merken: olie, filters, remmen, distributieriem, diagnose en meer."
+    },
+    "inspection": {
+      "title": "Keuringvoorbereiding",
+      "description": "Volledige inspectie voor de technische keuring, reparatie van controlegebreken en persoonlijk advies."
+    },
+    "vans": {
+      "title": "Lichte vrachtwagens",
+      "description": "Verkoop van gecontroleerde tweedehands bestelwagens met expertise en aftersales."
+    },
+    "cta": "Ontdek al onze diensten"
+  },
+  "vehicles": {
+    "title": "Ons aanbod lichte vrachtwagens",
+    "subtitle": "Gecontroleerde voertuigen voor uw zakelijke activiteit.",
+    "viewAll": "Bekijk volledig aanbod",
+    "details": "Bekijk fiche",
+    "price": "Prijs",
+    "mileage": "Kilometerstand",
+    "fuel": "Brandstof",
+    "year": "Bouwjaar",
+    "filter": "Filteren",
+    "sort": "Sorteren op",
+    "noResults": "Geen voertuigen gevonden die voldoen aan uw criteria.",
+    "contactForMore": "Geïnteresseerd ? Neem contact op voor meer informatie of een proefrit."
+  },
+  "testimonial": {
+    "title": "Wat klanten zeggen",
+    "quote": "Uitstekende service en vakkundig advies ! S&S bv heeft mijn verwachtingen overtroffen.",
+    "author": "Een tevreden klant uit Oudenburg"
+  },
+  "faq": {
+    "title": "Veelgestelde vragen",
+    "items": {
+      "frequency": {
+        "question": "Hoe vaak moet ik mijn auto laten onderhouden ?",
+        "answer": "Dit hangt af van uw merk en rijgedrag. Gemiddeld adviseren wij klein onderhoud elk jaar of om de 15.000 km, en groot onderhoud om de 2 jaar of 30.000 km. Raadpleeg uw onderhoudsboekje voor specifieke richtlijnen."
+      },
+      "extraIssues": {
+        "question": "Wat als er tijdens het onderhoud extra gebreken worden ontdekt ?",
+        "answer": "Wij nemen altijd eerst contact met u op voor we extra werk uitvoeren. U krijgt een duidelijke uitleg en prijsindicatie. Niets gebeurt zonder uw goedkeuring."
+      },
+      "payment": {
+        "question": "Welke betaalmethoden accepteren jullie ?",
+        "answer": "U kunt contant betalen, met bankkaart of via overschrijving. Voor grotere bedragen kunnen we een betalingsregeling bespreken. De factuur ontvangt u direct na afloop."
+      },
+      "waiting": {
+        "question": "Kan ik wachten tijdens het onderhoud ?",
+        "answer": "Voor een klein onderhoud van 1 à 2 uur kunt u eventueel wachten. Bij groot onderhoud of complexe reparaties adviseren wij uw wagen achter te laten."
+      },
+      "hours": {
+        "question": "Wat zijn jullie openingsuren ?",
+        "answer": "Wij werken enkel op afspraak, maandag tot vrijdag van 8u00 tot 12u00 en van 13u00 tot 16u30. Zaterdag en zondag gesloten."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contacteer ons",
+    "subtitle": "Een offerte of afspraak nodig ? Neem direct contact op.",
+    "address": "Adres",
+    "phone": "Telefoon",
+    "email": "E-mail",
+    "hours": "Openingsuren",
+    "appointmentOnly": "Enkel op afspraak",
+    "weekdays": "Maandag - Vrijdag : 08:00-12:00 en 13:00-16:30",
+    "weekend": "Zaterdag & Zondag : gesloten",
+    "cta": "Vraag online een offerte aan"
+  },
+  "quote": {
+    "title": "Offerte aanvragen",
+    "subtitle": "Beschrijf uw vraag en wij contacteren u spoedig.",
+    "name": "Volledige naam",
+    "phone": "Telefoon",
+    "email": "E-mail",
+    "serviceType": "Soort dienst",
+    "vehicleInfo": "Voertuig (merk, model, jaar)",
+    "message": "Bericht / details",
+    "submit": "Verstuur aanvraag",
+    "success": "Bedankt ! Uw aanvraag is succesvol verzonden. Wij nemen spoedig contact op.",
+    "required": "Dit veld is verplicht",
+    "invalidEmail": "Gelieve een geldig e-mailadres in te voeren",
+    "serviceTypes": {
+      "maintenance": "Onderhoud",
+      "repair": "Herstelling",
+      "inspection": "Keuringvoorbereiding",
+      "van": "Aankoop bestelwagen",
+      "other": "Andere"
+    }
+  },
+  "admin": {
+    "title": "Beheerpaneel",
+    "subtitle": "Beheer het aanbod voertuigen.",
+    "addVehicle": "Voertuig toevoegen",
+    "edit": "Bewerken",
+    "delete": "Verwijderen",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "confirmDelete": "Bent u zeker dat u dit voertuig wilt verwijderen ?",
+    "vehicleSaved": "Voertuig succesvol opgeslagen.",
+    "vehicleDeleted": "Voertuig succesvol verwijderd.",
+    "fields": {
+      "title": "Titel",
+      "price": "Prijs (€)",
+      "mileage": "Kilometerstand",
+      "fuel": "Brandstof",
+      "year": "Bouwjaar",
+      "description": "Beschrijving",
+      "image": "Afbeelding URL"
+    }
+  },
+  "footer": {
+    "rights": "Alle rechten voorbehouden.",
+    "terms": "Algemene voorwaarden",
+    "privacy": "Privacybeleid"
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "description": "De pagina die u zoekt bestaat niet of is verplaatst.",
+    "back": "Terug naar home"
+  },
+  "cookieBanner": {
+    "message": "Deze website gebruikt alleen technische cookies nodig voor de werking ervan.",
+    "accept": "Begrepen"
+  }
+}

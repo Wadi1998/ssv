@@ -1,0 +1,162 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "vehicles": "Camionnettes",
+    "quote": "Devis",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Votre garage indépendant à Oudenburg",
+    "subtitle": "Entretien, réparations et vente de camionnettes légères. Service personnalisé, prix transparents et expertise de toutes marques.",
+    "ctaQuote": "Demander un devis",
+    "ctaVehicles": "Voir les camionnettes"
+  },
+  "whyChoose": {
+    "title": "Pourquoi choisir S&S bv ?",
+    "subtitle": "Un service artisanal avec l'expertise d'un professionnel passionné.",
+    "items": {
+      "allBrands": {
+        "title": "Toutes marques",
+        "description": "Chaque véhicule est traité avec la même expertise, qu'il s'agisse d'une citadine ou d'une camionnette."
+      },
+      "personalService": {
+        "title": "Service personnalisé",
+        "description": "Vous parlez directement au garagiste qui s'occupe de votre véhicule. Pas de numéro, pas d'intermédiaire."
+      },
+      "fairPrices": {
+        "title": "Prix honnêtes",
+        "description": "Devis clair et transparent avant chaque intervention. Vous ne payez que le travail réellement effectué."
+      }
+    }
+  },
+  "services": {
+    "title": "Nos services",
+    "subtitle": "De l'entretien courant à la vente de camionnettes, nous couvrons tous vos besoins automobiles.",
+    "maintenance": {
+      "title": "Entretien & Réparations",
+      "description": "Petit et grand entretien pour toutes marques : vidange, filtres, freins, courroie, diagnostic et plus encore."
+    },
+    "inspection": {
+      "title": "Pré-contrôle technique",
+      "description": "Inspection complète avant le contrôle technique, réparations des points de contrôle et conseil personnalisé."
+    },
+    "vans": {
+      "title": "Camionnettes légères",
+      "description": "Vente de camionnettes d'occasion contrôlées avec expertise et service après-vente."
+    },
+    "cta": "Découvrir tous nos services"
+  },
+  "vehicles": {
+    "title": "Notre sélection de camionnettes",
+    "subtitle": "Des véhicules contrôlés pour votre activité professionnelle.",
+    "viewAll": "Voir tout l'offre",
+    "details": "Voir la fiche",
+    "price": "Prix",
+    "mileage": "Kilométrage",
+    "fuel": "Carburant",
+    "year": "Année",
+    "filter": "Filtrer",
+    "sort": "Trier par",
+    "noResults": "Aucun véhicule ne correspond à vos critères.",
+    "contactForMore": "Intéressé ? Contactez-nous pour plus d'informations ou pour un essai."
+  },
+  "testimonial": {
+    "title": "Ce que disent nos clients",
+    "quote": "Excellent service et conseil expert ! S&S bv a dépassé mes attentes.",
+    "author": "Un client satisfait d'Oudenburg"
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": {
+      "frequency": {
+        "question": "À quelle fréquence dois-je faire entretenir ma voiture ?",
+        "answer": "Cela dépend de votre véhicule et de votre utilisation. En règle générale, nous recommandons un petit entretien tous les ans ou tous les 15 000 km, et un grand entretien tous les 2 ans ou 30 000 km. Consultez votre carnet d'entretien pour les recommandations spécifiques."
+      },
+      "extraIssues": {
+        "question": "Que se passe-t-il si des problèmes supplémentaires sont découverts ?",
+        "answer": "Nous vous contactons toujours avant d'effectuer des travaux supplémentaires. Vous recevez une explication claire du problème et un devis. Rien n'est fait sans votre accord."
+      },
+      "payment": {
+        "question": "Quels modes de paiement acceptez-vous ?",
+        "answer": "Vous pouvez payer en espèces, par carte bancaire ou par virement. Pour les montants importants, nous pouvons discuter d'un arrangement de paiement. Vous recevez votre facture directement après les travaux."
+      },
+      "waiting": {
+        "question": "Puis-je attendre pendant l'entretien ?",
+        "answer": "Pour un petit entretien de 1 à 2 heures, vous pouvez attendre sur place. Pour un grand entretien ou des réparations complexes, nous vous recommandons de laisser votre véhicule."
+      },
+      "hours": {
+        "question": "Quels sont vos horaires ?",
+        "answer": "Nous travaillons uniquement sur rendez-vous, du lundi au vendredi de 8h00 à 12h00 et de 13h00 à 16h30. Samedi et dimanche fermé."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Besoin d'un devis ou d'un rendez-vous ? Contactez-nous directement.",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "Email",
+    "hours": "Horaires",
+    "appointmentOnly": "Uniquement sur rendez-vous",
+    "weekdays": "Lundi - Vendredi : 08:00-12:00 et 13:00-16:30",
+    "weekend": "Samedi & Dimanche : fermé",
+    "cta": "Demander un devis en ligne"
+  },
+  "quote": {
+    "title": "Demander un devis",
+    "subtitle": "Décrivez votre besoin et nous vous recontactons rapidement.",
+    "name": "Nom complet",
+    "phone": "Téléphone",
+    "email": "Email",
+    "serviceType": "Type de service",
+    "vehicleInfo": "Véhicule (marque, modèle, année)",
+    "message": "Message / détails",
+    "submit": "Envoyer ma demande",
+    "success": "Merci ! Votre demande a bien été envoyée. Nous vous recontactons sous peu.",
+    "required": "Ce champ est requis",
+    "invalidEmail": "Veuillez entrer une adresse email valide",
+    "serviceTypes": {
+      "maintenance": "Entretien",
+      "repair": "Réparation",
+      "inspection": "Pré-contrôle technique",
+      "van": "Achat camionnette",
+      "other": "Autre"
+    }
+  },
+  "admin": {
+    "title": "Panneau d'administration",
+    "subtitle": "Gérez les véhicules du catalogue.",
+    "addVehicle": "Ajouter un véhicule",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirmDelete": "Êtes-vous sûr de vouloir supprimer ce véhicule ?",
+    "vehicleSaved": "Véhicule enregistré avec succès.",
+    "vehicleDeleted": "Véhicule supprimé avec succès.",
+    "fields": {
+      "title": "Titre",
+      "price": "Prix (€)",
+      "mileage": "Kilométrage",
+      "fuel": "Carburant",
+      "year": "Année",
+      "description": "Description",
+      "image": "Image URL"
+    }
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "terms": "Conditions générales",
+    "privacy": "Politique de confidentialité"
+  },
+  "notFound": {
+    "title": "Page non trouvée",
+    "description": "La page que vous recherchez n'existe pas ou a été déplacée.",
+    "back": "Retour à l'accueil"
+  },
+  "cookieBanner": {
+    "message": "Ce site utilise uniquement des cookies techniques nécessaires à son fonctionnement.",
+    "accept": "J'ai compris"
+  }
+}

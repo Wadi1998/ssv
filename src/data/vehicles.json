@@ -1,0 +1,74 @@
+[
+  {
+    "id": "21282449",
+    "title": "VW Crafter L3 H3 2.0 TDI",
+    "subtitle": "106 170 KM - Keuring et Car.Pass OK",
+    "price": 19900,
+    "mileage": 106170,
+    "fuel": "Diesel",
+    "year": 2018,
+    "image": "/vehicles/placeholder-van-1.jpg",
+    "description": "Volkswagen Crafter en excellent état. Longue empattement L3, hauteur H3. Keuring et Car.Pass en règle. Idéal pour professionnels.",
+    "features": [
+      "Empattement L3 / Hauteur H3",
+      "Moteur 2.0 TDI",
+      "Car.Pass disponible",
+      "Contrôle technique OK"
+    ],
+    "featured": true
+  },
+  {
+    "id": "21282392",
+    "title": "Iveco New Daily Fg 70.140 Maxi L4 H3",
+    "subtitle": "3.0 CNG - 105 kW / 140 PK",
+    "price": 13500,
+    "mileage": 185000,
+    "fuel": "CNG",
+    "year": 2017,
+    "image": "/vehicles/placeholder-van-2.jpg",
+    "description": "Iveco Daily Maxi en version CNG (GNV). Fiscalement avantageux. Empattement L4, hauteur H3. Grand volume de chargement.",
+    "features": [
+      "Carburant CNG économique",
+      "Empattement L4 / Hauteur H3",
+      "Volume de chargement important",
+      "Entretien suivi"
+    ],
+    "featured": true
+  },
+  {
+    "id": "21321859",
+    "title": "Renault Master Nacelle Élévateur",
+    "subtitle": "241 heures - 109 417 km - Keuring OK",
+    "price": 22990,
+    "mileage": 109417,
+    "fuel": "Diesel",
+    "year": 2016,
+    "image": "/vehicles/placeholder-van-3.jpg",
+    "description": "Renault Master équipé d'une nacelle élévateur. Parfait pour travaux en hauteur et interventions techniques. Faible utilisation de la nacelle.",
+    "features": [
+      "Nacelle élévateur intégrée",
+      "241 heures d'utilisation",
+      "Contrôle technique OK",
+      "Véhicule utilitaire spécialisé"
+    ],
+    "featured": true
+  },
+  {
+    "id": "21321481",
+    "title": "Volkswagen Crafter Van Fg L3 H3 30-14",
+    "subtitle": "2.0 TDI - 130 kW / 177 ch BiTurbo - 164 161 km",
+    "price": 18900,
+    "mileage": 164161,
+    "fuel": "Diesel",
+    "year": 2019,
+    "image": "/vehicles/placeholder-van-4.jpg",
+    "description": "VW Crafter Van puissant avec moteur BiTurbo 177 ch. Configuration L3 H3 idéale pour le transport professionnel.",
+    "features": [
+      "Moteur 2.0 TDI BiTurbo 177 ch",
+      "Empattement L3 / Hauteur H3",
+      "Véhicule entretenu",
+      "Pret pour utilisation professionnelle"
+    ],
+    "featured": true
+  }
+]

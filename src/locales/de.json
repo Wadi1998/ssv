@@ -1,0 +1,162 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "services": "Dienstleistungen",
+    "vehicles": "Transporter",
+    "quote": "Angebot",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Ihre unabhängige Werkstatt in Oudenburg",
+    "subtitle": "Wartung, Reparaturen und Verkauf von leichten Nutzfahrzeugen. Persönlicher Service, transparente Preise und Fachwissen für alle Marken.",
+    "ctaQuote": "Angebot anfordern",
+    "ctaVehicles": "Transporter ansehen"
+  },
+  "whyChoose": {
+    "title": "Warum S&S bv wählen ?",
+    "subtitle": "Handwerklicher Service mit dem Fachwissen eines leidenschaftlichen Profis.",
+    "items": {
+      "allBrands": {
+        "title": "Alle Marken",
+        "description": "Jedes Fahrzeug wird mit derselben Expertise behandelt, vom Kleinwagen bis zum Transporter."
+      },
+      "personalService": {
+        "title": "Persönlicher Service",
+        "description": "Sie sprechen direkt mit dem Mechaniker, der an Ihrem Fahrzeug arbeitet. Keine Nummer, kein Mittelsmann."
+      },
+      "fairPrices": {
+        "title": "Faire Preise",
+        "description": "Klares und transparentes Angebot vor jeder Arbeit. Sie zahlen nur für die tatsächlich erledigte Arbeit."
+      }
+    }
+  },
+  "services": {
+    "title": "Unsere Leistungen",
+    "subtitle": "Von der Routinewartung bis zum Verkauf von Transportern, wir decken alle Ihre Fahrzeugbedürfnisse ab.",
+    "maintenance": {
+      "title": "Wartung & Reparaturen",
+      "description": "Kleine und große Inspektion für alle Marken: Öl, Filter, Bremsen, Zahnriemen, Diagnose und mehr."
+    },
+    "inspection": {
+      "title": "Vorab-TÜV",
+      "description": "Umfassende Inspektion vor der technischen Überprüfung, Reparatur von Kontrollmängeln und persönliche Beratung."
+    },
+    "vans": {
+      "title": "Leichte Nutzfahrzeuge",
+      "description": "Verkauf geprüfter gebrauchter Transporter mit Fachwissen und Service nach dem Kauf."
+    },
+    "cta": "Alle Dienstleistungen entdecken"
+  },
+  "vehicles": {
+    "title": "Unsere Auswahl an Transportern",
+    "subtitle": "Geprüfte Fahrzeuge für Ihre geschäftliche Tätigkeit.",
+    "viewAll": "Gesamtes Angebot ansehen",
+    "details": "Details ansehen",
+    "price": "Preis",
+    "mileage": "Kilometerstand",
+    "fuel": "Kraftstoff",
+    "year": "Baujahr",
+    "filter": "Filtern",
+    "sort": "Sortieren nach",
+    "noResults": "Keine Fahrzeuge entsprechen Ihren Kriterien.",
+    "contactForMore": "Interessiert ? Kontaktieren Sie uns für weitere Informationen oder eine Probefahrt."
+  },
+  "testimonial": {
+    "title": "Was unsere Kunden sagen",
+    "quote": "Ausgezeichneter Service und fachkundige Beratung ! S&S bv hat meine Erwartungen übertroffen.",
+    "author": "Ein zufriedener Kunde aus Oudenburg"
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen",
+    "items": {
+      "frequency": {
+        "question": "Wie oft sollte ich mein Auto warten lassen ?",
+        "answer": "Das hängt von Ihrem Fahrzeug und der Nutzung ab. Im Allgemeinen empfehlen wir eine kleine Inspektion jährlich oder alle 15.000 km, und eine große Inspektion alle 2 Jahre oder 30.000 km. Konsultieren Sie Ihr Serviceheft für spezifische Empfehlungen."
+      },
+      "extraIssues": {
+        "question": "Was passiert, wenn während der Wartung zusätzliche Probleme gefunden werden ?",
+        "answer": "Wir kontaktieren Sie immer, bevor wir zusätzliche Arbeiten durchführen. Sie erhalten eine klare Erklärung des Problems und ein Angebot. Ohne Ihre Zustimmung wird nichts gemacht."
+      },
+      "payment": {
+        "question": "Welche Zahlungsmethoden akzeptieren Sie ?",
+        "answer": "Sie können bar, mit Karte oder per Überweisung zahlen. Für größere Beträge können wir eine Zahlungsvereinbarung besprechen. Die Rechnung erhalten Sie direkt nach Abschluss der Arbeiten."
+      },
+      "waiting": {
+        "question": "Kann ich während der Wartung warten ?",
+        "answer": "Für kleine Wartungsarbeiten von 1 bis 2 Stunden können Sie vor Ort warten. Bei größeren Inspektionen oder komplexen Reparaturen empfehlen wir, das Fahrzeug bei uns zu lassen."
+      },
+      "hours": {
+        "question": "Was sind Ihre Öffnungszeiten ?",
+        "answer": "Wir arbeiten nur nach Terminvereinbarung, montags bis freitags von 8:00 bis 12:00 und von 13:00 bis 16:30. Samstag und Sonntag geschlossen."
+      }
+    }
+  },
+  "contact": {
+    "title": "Kontaktieren Sie uns",
+    "subtitle": "Benötigen Sie ein Angebot oder einen Termin ? Kontaktieren Sie uns direkt.",
+    "address": "Adresse",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "hours": "Öffnungszeiten",
+    "appointmentOnly": "Nur nach Termin",
+    "weekdays": "Montag - Freitag : 08:00-12:00 und 13:00-16:30",
+    "weekend": "Samstag & Sonntag : geschlossen",
+    "cta": "Online ein Angebot anfordern"
+  },
+  "quote": {
+    "title": "Angebot anfordern",
+    "subtitle": "Beschreiben Sie Ihren Bedarf und wir melden uns schnellstmöglich bei Ihnen.",
+    "name": "Vollständiger Name",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "serviceType": "Art der Dienstleistung",
+    "vehicleInfo": "Fahrzeug (Marke, Modell, Baujahr)",
+    "message": "Nachricht / Details",
+    "submit": "Anfrage senden",
+    "success": "Vielen Dank ! Ihre Anfrage wurde erfolgreich gesendet. Wir melden uns bald bei Ihnen.",
+    "required": "Dieses Feld ist erforderlich",
+    "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+    "serviceTypes": {
+      "maintenance": "Wartung",
+      "repair": "Reparatur",
+      "inspection": "Vorab-TÜV",
+      "van": "Transporter-Kauf",
+      "other": "Sonstiges"
+    }
+  },
+  "admin": {
+    "title": "Verwaltungsbereich",
+    "subtitle": "Verwalten Sie den Fahrzeugkatalog.",
+    "addVehicle": "Fahrzeug hinzufügen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "confirmDelete": "Sind Sie sicher, dass Sie dieses Fahrzeug löschen möchten ?",
+    "vehicleSaved": "Fahrzeug erfolgreich gespeichert.",
+    "vehicleDeleted": "Fahrzeug erfolgreich gelöscht.",
+    "fields": {
+      "title": "Titel",
+      "price": "Preis (€)",
+      "mileage": "Kilometerstand",
+      "fuel": "Kraftstoff",
+      "year": "Baujahr",
+      "description": "Beschreibung",
+      "image": "Bild-URL"
+    }
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten.",
+    "terms": "Allgemeine Geschäftsbedingungen",
+    "privacy": "Datenschutzrichtlinie"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "back": "Zurück zur Startseite"
+  },
+  "cookieBanner": {
+    "message": "Diese Website verwendet nur technisch notwendige Cookies für den Betrieb.",
+    "accept": "Verstanden"
+  }
+}
